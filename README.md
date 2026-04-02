@@ -143,7 +143,7 @@ Open `http://localhost:8501` in your browser.
 
 ## 🌐 Live Demo
 
-👉 **[View Live Dashboard](https://your-app.streamlit.app)**
+👉 **[View Live Dashboard](https://euroflights-dashboard-efe9yy9iq2itvfwbrmzbie.streamlit.app/)**
 
 ---
 
